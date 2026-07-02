@@ -14,7 +14,7 @@ inherit kernel-arch extlinuxconf-stm32mp
 
 B = "${WORKDIR}/build"
 
-UBOOT_EXTLINUX_BOOTSCR = "${WORKDIR}/boot.scr.cmd"
+UBOOT_EXTLINUX_BOOTSCR = "${UNPACKDIR}/boot.scr.cmd"
 UBOOT_EXTLINUX_BOOTSCR_IMG = "${B}/boot.scr.uimg"
 
 UBOOT_EXTLINUX_INSTALL_DIR ?= "/boot"

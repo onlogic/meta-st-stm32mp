@@ -148,7 +148,7 @@ do_install:append() {
     fi
     #modprobe dependencies
     install -d ${D}/${sysconfdir}/modprobe.d/
-    install -m 0644 ${WORKDIR}/modprobe.d/* ${D}/${sysconfdir}/modprobe.d/
+    install -m 0644 ${UNPACKDIR}/modprobe.d/* ${D}/${sysconfdir}/modprobe.d/
 
     # efi
     if ${@bb.utils.contains('MACHINE_FEATURES','efi','true','false',d)}; then
